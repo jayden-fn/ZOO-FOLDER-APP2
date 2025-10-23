@@ -1,0 +1,16 @@
+{% extends 'website/base.html' %}
+
+{% block content %}
+    <a class="btn btn-outside-primary btn-sm" href="{% url 'create-record %}">
+        create record
+    </a>
+
+    <h1> Welcome to the Dashboard {{user}} </h1>
+
+    {% for record in records %}
+        {{record.id}}
+        {{record.first_name}}
+        {{record.last_name}}
+    {% endfor %}
+
+{% endblock %}
